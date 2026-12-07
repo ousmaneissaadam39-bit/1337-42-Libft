@@ -1,5 +1,4 @@
 ![libft](libft.png)
-*This project has been created as part of the 42 curriculum by isousman.*
 
 # Libft
 *This project has been created as part of the 42 curriculum by isousman.*
