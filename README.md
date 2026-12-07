@@ -6,8 +6,6 @@
 
 # Libft - 1337 / 42 School Project
 
-![Validation 100%](./assets/libft.png)
-
 ## 📋 Table of Contents
 * [About The Project](#about-the-project)
 * [List of Functions](#list-of-functions)
